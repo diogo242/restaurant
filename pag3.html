@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Mon restaurant ,Les contacts</title>
+        <meta name="description" content="Un texte décrivant notre restaurant">
+        <style>
+            img{
+                display:block;
+                margin:0 auto;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Les contacts du restaurant DIOGO</h1>
+            <nav class="ellipse-menu">
+                <a href="pag1.html" title="Accueil">Accueil</a>
+                <a href="pag2.html" title="Voir le Menu">Menu</a>
+                <a href="pag3.html" title="Les contacts">Contacts</a>
+            </nav> 
+            <img src="photo4.png" width="1260" height="500"/>
+        </header>
+        <section>
+            <h2>Localisation du restaurant DIOGO</h2>
+            <p>Agla agongbomè</br>
+               A queques mètres de l'école publique Agla agongbomè</p>
+        </section>
+        <h3>Envoyer un email</h3>
+        <form  action="pag3.html" >
+            <div>
+               <label for="email">Votre email<sup>"</sup></label> 
+               <input type="email" required id="email" name="email" placeholder="votre@email.fr">
+            </div>
+            <div>
+               <label for="firstname">Votre prénom<sup>"</sup></label> 
+               <input type="text" required id="firstname" nom="firstname">
+            </div>
+            <div>
+               <label for="message">Votre prénom<sup>"</sup></label> 
+               <textarea type="text" required id="message" nom="message" placeholder="Veuillez noter vos préoccupations"></textarea>
+            </div>
+            <button type="submit">Envoyer votre  email</button>
+        </form>
+        <footer>
+            <address>Diogo de diogoahilihan@gmail.com</address>
+        </footer>
+    </body>
+</html>
